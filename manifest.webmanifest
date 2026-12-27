@@ -1,0 +1,32 @@
+{
+  "background_color": "#050816",
+  "description": "AFTER DARK用スマホコントローラー。コード入力でPCのゲームに接続して、レバー＋4ボタンで操作できる。",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "assets/pwa/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "assets/pwa/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "assets/pwa/icon-maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "ja",
+  "name": "AFTER DARK コントローラー",
+  "orientation": "landscape",
+  "scope": "./",
+  "short_name": "ADコントローラー",
+  "start_url": "./index.html?pad=app",
+  "theme_color": "#050816"
+}
